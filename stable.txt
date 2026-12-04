@@ -1,20 +1,23 @@
 EFR-CHANNEL-1
 track	stable
-serial	20261204191600
-published	2026-12-04T19:16:00+00:00
-app.versionCode	311020101
-app.versionName	1.1.0.1
+serial	20261204195400
+published	2026-12-04T19:54:00+00:00
+app.versionCode	311020102
+app.versionName	1.1.0.2
 app.minVersionCode	0
 app.bytes	1023781626
-app.sha256	9ef43b3368d781468869b9faf3f6e80642a1187a0c0ebe1c3d3820e492e8da2c
-app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
-app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
-app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
-app.notes	73efootball 1.1.0.1：\n· 修复：从 1.0.x 更新到 1.1.0 后进入游戏提示“传奇资源准备失败 source_version_mismatch pc3700_mobile_and.pak”\n· 下载：从 1.1.0 更新约 34 MB，无需下载新资源；从 1.0.x 更新需下载完整安装包（约 1 GB）和资源包（约 5 GB）
-app.notes.en	73efootball 1.1.0.1:\n· Fix: after updating from 1.0.x to 1.1.0, entering the game failed with "source_version_mismatch pc3700_mobile_and.pak"\n· Download: about 34 MB from 1.1.0, no new resources; from 1.0.x the full app (about 1 GB) and resource pack (about 5 GB) are needed
-app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
-app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
-app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
+app.sha256	3f2296b13db6300c7df2066a8fdc8e8da27e923c968d93a883709e6aa56d3337
+app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.2.apk
+app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.2.apk
+app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.2.apk
+app.notes	73efootball 1.1.0.2：\n· 修复：有自制教练的玩家从 1.0.x 更新后，进入游戏或打开编辑器提示“当前基线已有其他作品…旧选择需显式合并”\n· 修复：从 1.0.x 更新到 1.1.0 后提示“传奇资源准备失败 source_version_mismatch pc3700_mobile_and.pak”（1.1.0.1 已修，本版包含）\n· 下载：从 1.1.0 / 1.1.0.1 更新约 34 MB，无需下载新资源；从 1.0.x 更新需下载完整安装包（约 1 GB）和资源包（约 5 GB）
+app.notes.en	73efootball 1.1.0.2:\n· Fix: players with custom coaches got "the current baseline already has other works ... merge the old selection explicitly" when entering the game or opening the editor after updating from 1.0.x\n· Fix: "source_version_mismatch pc3700_mobile_and.pak" after updating from 1.0.x to 1.1.0 (fixed in 1.1.0.1, included)\n· Download: about 34 MB from 1.1.0 / 1.1.0.1, no new resources; from 1.0.x the full app (about 1 GB) and resource pack (about 5 GB) are needed
+app.delta	311020100	33737926	37b8561481f0eb9913063d97f501b464eded5a0561ea8be7e7007668e4c50bef	https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0--to--73efootball-1.1.0.2.efd
+app.delta	311020100	33737926	37b8561481f0eb9913063d97f501b464eded5a0561ea8be7e7007668e4c50bef	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0--to--73efootball-1.1.0.2.efd
+app.delta	311020100	33737926	37b8561481f0eb9913063d97f501b464eded5a0561ea8be7e7007668e4c50bef	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0--to--73efootball-1.1.0.2.efd
+app.delta	311020101	33737926	a2c65e4878114c520b8bbcba75723ebab19517f9fabcf84dc7c71826ccb166eb	https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.1--to--73efootball-1.1.0.2.efd
+app.delta	311020101	33737926	a2c65e4878114c520b8bbcba75723ebab19517f9fabcf84dc7c71826ccb166eb	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.1--to--73efootball-1.1.0.2.efd
+app.delta	311020101	33737926	a2c65e4878114c520b8bbcba75723ebab19517f9fabcf84dc7c71826ccb166eb	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.1--to--73efootball-1.1.0.2.efd
 resources	311010209	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010210	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010211	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
@@ -34,6 +37,7 @@ resources	311010225	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759
 resources	311010226	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759bde0
 resources	311020100	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 resources	311020101	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
+resources	311020102	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 bundle	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	1078110
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
@@ -95,4 +99,4 @@ pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	0	19922944
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	1	1992294400	27ce747f54f1022d330bdf6d7552848d10aaddb6e1465b06eba914c9bd8866d1
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	2	1126757418	75913f81a66a94fb55af7af38fbc2da1d26f24b861a141602118b418d4c05fcd
 packlink	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	qq	https://qfile.qq.com/q/MgXigC64cm
-sig	MEQCIGKa5IK5Zyk3DQ2K6+xz3rj/rRnxSSpuk8D6WuWONp5WAiB23KeIr/83EJE8sfKHVcHdSPqIKsM0USXZlrMlBQdmOA==
+sig	MEQCIFDu22AWZcpHeunvAiowherYhtPsvuGOhlpyS3U9f2tTAiBvddAK5pnO/KC+zQUOKz4bSz+iDIP2OwoG2o+dmUeXYA==
