@@ -1,17 +1,20 @@
 EFR-CHANNEL-1
 track	stable
-serial	20261204182722
-published	2026-12-04T18:27:22+00:00
-app.versionCode	311020100
-app.versionName	1.1.0
+serial	20261204191600
+published	2026-12-04T19:16:00+00:00
+app.versionCode	311020101
+app.versionName	1.1.0.1
 app.minVersionCode	0
 app.bytes	1023781626
-app.sha256	bc62c13e33d1eaba5bed5b1bce9d920c2d4e7fcd984d946e1f7f0960266e2372
-app.url	https://github.com/7othreee/73football/releases/download/v1.1.0/73efootball-1.1.0.apk
-app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0/73efootball-1.1.0.apk
-app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0/73efootball-1.1.0.apk
-app.notes	73efootball 1.1.0：\n· 更新：客户端更新到官方 11.2.0 版本\n· 新增：同步最新球员卡\n· 新增：巴拉克、久巴、特里、乔治·维阿四张球员卡（自制卡池），基恩/科尔小头像更新，新卡显示中文名\n· 下载：安装包约 1 GB（需完整下载），进入前还需下载资源包约 5 GB（游戏引擎升级，官方资源几乎全部更新，从 1.0.x 更新也需整包下载）
-app.notes.en	73efootball 1.1.0:\n· Update: client updated to the official 11.2.0 version\n· New: synced with the latest player cards\n· New: Ballack, Dzyuba, Terry and George Weah cards (custom pack); new small portraits for Keane / Cole; Chinese names for the new cards\n· Download: about 1 GB app (full download) plus a resource pack of about 5 GB before playing (engine update: almost all official assets changed, so updating from 1.0.x also downloads the full pack)
+app.sha256	9ef43b3368d781468869b9faf3f6e80642a1187a0c0ebe1c3d3820e492e8da2c
+app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
+app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
+app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
+app.notes	73efootball 1.1.0.1：\n· 修复：从 1.0.x 更新到 1.1.0 后进入游戏提示“传奇资源准备失败 source_version_mismatch pc3700_mobile_and.pak”\n· 下载：从 1.1.0 更新约 34 MB，无需下载新资源；从 1.0.x 更新需下载完整安装包（约 1 GB）和资源包（约 5 GB）
+app.notes.en	73efootball 1.1.0.1:\n· Fix: after updating from 1.0.x to 1.1.0, entering the game failed with "source_version_mismatch pc3700_mobile_and.pak"\n· Download: about 34 MB from 1.1.0, no new resources; from 1.0.x the full app (about 1 GB) and resource pack (about 5 GB) are needed
+app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
+app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
+app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
 resources	311010209	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010210	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010211	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
@@ -30,6 +33,7 @@ resources	311010224	7e2d90ffe57929afd556adb1137a29b6627f7c32aa19732b1bac4a8e2817
 resources	311010225	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759bde0
 resources	311010226	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759bde0
 resources	311020100	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
+resources	311020101	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 bundle	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	1078110
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
@@ -91,4 +95,4 @@ pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	0	19922944
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	1	1992294400	27ce747f54f1022d330bdf6d7552848d10aaddb6e1465b06eba914c9bd8866d1
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	2	1126757418	75913f81a66a94fb55af7af38fbc2da1d26f24b861a141602118b418d4c05fcd
 packlink	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	qq	https://qfile.qq.com/q/MgXigC64cm
-sig	MEUCIF6gkknQnnqfyK2hXZJVMHdZ1IxVWw+pqZWrUcc+LKCGAiEA23AoOhdhflm/D/6Q6dzNl/E5A0cpOGfYjE+fNnGvKs4=
+sig	MEQCIGKa5IK5Zyk3DQ2K6+xz3rj/rRnxSSpuk8D6WuWONp5WAiB23KeIr/83EJE8sfKHVcHdSPqIKsM0USXZlrMlBQdmOA==
