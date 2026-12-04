@@ -42,7 +42,7 @@ window.CHANGELOG = {
     // 手动资源包（QQ 闪传 / 网盘）：有链接时页面显示下载按钮；没有就提示“稍后提供”。
     // 例：{ label: "QQ 闪传", url: "https://...", file: "73efootball-resources-3e2fdeec.zip", sizeMB: 4552 }
     packLinks: [
-      // 1.1.0 资源包（fea03f07）的 QQ 闪传链接待用户上传后填写；旧 7e2d90ff 包不适用于 1.1.0，已移除
+      { label: "QQ 闪传", url: "https://qfile.qq.com/q/MgXigC64cm", file: "73efootball-resources-fea03f07.zip", sizeMB: 5111 }
     ]
   },
   releases: [
