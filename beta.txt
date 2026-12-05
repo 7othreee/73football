@@ -1,20 +1,29 @@
 EFR-CHANNEL-1
 track	beta
-serial	20261204191038
-published	2026-12-04T19:10:38+00:00
-app.versionCode	311020101
-app.versionName	1.1.0.1
+serial	20261205100819
+published	2026-12-05T10:08:19+00:00
+app.versionCode	311020104
+app.versionName	1.1.0.4
 app.minVersionCode	0
-app.bytes	1023781626
-app.sha256	9ef43b3368d781468869b9faf3f6e80642a1187a0c0ebe1c3d3820e492e8da2c
-app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
-app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
-app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0.1.apk
-app.notes	73efootball 1.1.0.1 测试版：\n· 修复：从 1.0.x 更新到 1.1.0 后进入游戏提示“传奇资源准备失败 source_version_mismatch pc3700_mobile_and.pak”\n· 从 1.1.0 更新约 34 MB，无需下载新资源
-app.notes.en	73efootball 1.1.0.1 test build:\n· Fix: after updating from 1.0.x to 1.1.0, entering the game failed with "legend resources not ready: source_version_mismatch pc3700_mobile_and.pak"\n· About 34 MB update from 1.1.0, no new resources
-app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
-app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
-app.delta	311020100	33737926	5eb315656a29ae3a661e09db9c88e5c152c368b69475965d28085f5c2499a1c1	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.1-beta/73efootball-1.1.0--to--73efootball-1.1.0.1.efd
+app.bytes	1023785722
+app.sha256	47c54281acb9ffb62fdca546b66c770092e73f87e3b4f5d8f77d2e95e3157042
+app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.4.apk
+app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.4.apk
+app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.4.apk
+app.notes	73efootball 1.1.0.4 测试版：\n· 修复：选择指定技能（特别是特殊技能）时提示错误 C_IUMB_9999，无法学习\n· 从 1.1.0.3 更新约 34 MB，从 1.1.0 / 1.1.0.1 / 1.1.0.2 约 90 MB，无需下载新资源
+app.notes.en	73efootball 1.1.0.4 test build:\n· Fix: picking a designated skill (special skills in particular) failed with error C_IUMB_9999\n· About 34 MB from 1.1.0.3, 90 MB from 1.1.0 / 1.1.0.1 / 1.1.0.2, no new resources
+app.delta	311020100	90253859	699a5aa594c823fd1235112f6e21cdb85a10456b3b0a0b60c26643c9cad77fb7	https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0--to--73efootball-1.1.0.4.efd
+app.delta	311020100	90253859	699a5aa594c823fd1235112f6e21cdb85a10456b3b0a0b60c26643c9cad77fb7	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0--to--73efootball-1.1.0.4.efd
+app.delta	311020100	90253859	699a5aa594c823fd1235112f6e21cdb85a10456b3b0a0b60c26643c9cad77fb7	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0--to--73efootball-1.1.0.4.efd
+app.delta	311020101	90253859	46a5a2bb57700386e7a99b9267952607fc40077987b13a7aef86489a5e7b40f9	https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.1--to--73efootball-1.1.0.4.efd
+app.delta	311020101	90253859	46a5a2bb57700386e7a99b9267952607fc40077987b13a7aef86489a5e7b40f9	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.1--to--73efootball-1.1.0.4.efd
+app.delta	311020101	90253859	46a5a2bb57700386e7a99b9267952607fc40077987b13a7aef86489a5e7b40f9	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.1--to--73efootball-1.1.0.4.efd
+app.delta	311020102	90253859	2db6b86d96622abc92a53f246318e2542d5526b59764a37c5c33e18c9c340a0f	https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.2--to--73efootball-1.1.0.4.efd
+app.delta	311020102	90253859	2db6b86d96622abc92a53f246318e2542d5526b59764a37c5c33e18c9c340a0f	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.2--to--73efootball-1.1.0.4.efd
+app.delta	311020102	90253859	2db6b86d96622abc92a53f246318e2542d5526b59764a37c5c33e18c9c340a0f	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.2--to--73efootball-1.1.0.4.efd
+app.delta	311020103	33739805	b61efc61cbd2e47a893def8f67e55a4aad4947041cf6fd894b96cea559061b11	https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.3--to--73efootball-1.1.0.4.efd
+app.delta	311020103	33739805	b61efc61cbd2e47a893def8f67e55a4aad4947041cf6fd894b96cea559061b11	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.3--to--73efootball-1.1.0.4.efd
+app.delta	311020103	33739805	b61efc61cbd2e47a893def8f67e55a4aad4947041cf6fd894b96cea559061b11	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.4-beta/73efootball-1.1.0.3--to--73efootball-1.1.0.4.efd
 resources	311010209	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010210	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010211	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
@@ -34,6 +43,9 @@ resources	311010225	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759
 resources	311010226	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759bde0
 resources	311020100	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 resources	311020101	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
+resources	311020102	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
+resources	311020103	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
+resources	311020104	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 bundle	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	1078110
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
@@ -95,4 +107,4 @@ pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	0	19922944
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	1	1992294400	27ce747f54f1022d330bdf6d7552848d10aaddb6e1465b06eba914c9bd8866d1
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	2	1126757418	75913f81a66a94fb55af7af38fbc2da1d26f24b861a141602118b418d4c05fcd
 packlink	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	qq	https://qfile.qq.com/q/MgXigC64cm
-sig	MEQCIEQukDtU2SnJNXd8IfyjJflGBBKR2eCKMsPIRl3ERpioAiBolzcGfQCUpd4u3HxyjCC8KpOIBRLqJcKka8IncYAeUA==
+sig	MEUCIQDUefYgAegRzlw87FcVi/wRop/apC+owFruydxO3G4ljQIgSCHFtpX3O3agHAlayknjJZc/vWIm+pxbcbchrBkgtLg=
