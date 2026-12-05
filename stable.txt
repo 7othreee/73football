@@ -1,23 +1,26 @@
 EFR-CHANNEL-1
 track	stable
-serial	20261204195400
-published	2026-12-04T19:54:00+00:00
-app.versionCode	311020102
-app.versionName	1.1.0.2
+serial	20261205093118
+published	2026-12-05T09:31:18+00:00
+app.versionCode	311020103
+app.versionName	1.1.0.3
 app.minVersionCode	0
-app.bytes	1023781626
-app.sha256	3f2296b13db6300c7df2066a8fdc8e8da27e923c968d93a883709e6aa56d3337
-app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.2.apk
-app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.2.apk
-app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.2.apk
-app.notes	73efootball 1.1.0.2：\n· 修复：有自制教练的玩家从 1.0.x 更新后，进入游戏或打开编辑器提示“当前基线已有其他作品…旧选择需显式合并”\n· 修复：从 1.0.x 更新到 1.1.0 后提示“传奇资源准备失败 source_version_mismatch pc3700_mobile_and.pak”（1.1.0.1 已修，本版包含）\n· 下载：从 1.1.0 / 1.1.0.1 更新约 34 MB，无需下载新资源；从 1.0.x 更新需下载完整安装包（约 1 GB）和资源包（约 5 GB）
-app.notes.en	73efootball 1.1.0.2:\n· Fix: players with custom coaches got "the current baseline already has other works ... merge the old selection explicitly" when entering the game or opening the editor after updating from 1.0.x\n· Fix: "source_version_mismatch pc3700_mobile_and.pak" after updating from 1.0.x to 1.1.0 (fixed in 1.1.0.1, included)\n· Download: about 34 MB from 1.1.0 / 1.1.0.1, no new resources; from 1.0.x the full app (about 1 GB) and resource pack (about 5 GB) are needed
-app.delta	311020100	33737926	37b8561481f0eb9913063d97f501b464eded5a0561ea8be7e7007668e4c50bef	https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0--to--73efootball-1.1.0.2.efd
-app.delta	311020100	33737926	37b8561481f0eb9913063d97f501b464eded5a0561ea8be7e7007668e4c50bef	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0--to--73efootball-1.1.0.2.efd
-app.delta	311020100	33737926	37b8561481f0eb9913063d97f501b464eded5a0561ea8be7e7007668e4c50bef	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0--to--73efootball-1.1.0.2.efd
-app.delta	311020101	33737926	a2c65e4878114c520b8bbcba75723ebab19517f9fabcf84dc7c71826ccb166eb	https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.1--to--73efootball-1.1.0.2.efd
-app.delta	311020101	33737926	a2c65e4878114c520b8bbcba75723ebab19517f9fabcf84dc7c71826ccb166eb	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.1--to--73efootball-1.1.0.2.efd
-app.delta	311020101	33737926	a2c65e4878114c520b8bbcba75723ebab19517f9fabcf84dc7c71826ccb166eb	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.2/73efootball-1.1.0.1--to--73efootball-1.1.0.2.efd
+app.bytes	1023785722
+app.sha256	7661f2c2f81cd9a14eaf3f770fcc8ad60bbce2acbdf67a017458c3c6c39a3f78
+app.url	https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.3.apk
+app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.3.apk
+app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.3.apk
+app.notes	73efootball 1.1.0.3：\n· 修复：指定技能、指定增能道具只能选普通项，特殊技能和特殊增能选不了\n· 修复：1.1.0 起球员已学技能、技能训练结果、DIY 球员和球员编辑器里的技能对不上（新版引擎技能编号变了）\n· 恢复 1.1.0 丢失的功能：卡面总评含增能、我的联赛可调时间/天气/草长/场地、我的联赛规则项与伤病设置、Trending 卡技能操作\n· 诊断日志：游戏闪退后导出的诊断日志会附带崩溃位置，便于定位问题\n· 下载：从 1.1.0 / 1.1.0.1 / 1.1.0.2 更新约 90 MB，无需下载新资源；从 1.0.x 更新需下载完整安装包（约 1 GB）和资源包（约 5 GB）
+app.notes.en	73efootball 1.1.0.3:\n· Fix: the designated skill / designated booster items only offered ordinary entries, no special skills or boosters\n· Fix: since 1.1.0 learned skills, skill-training results and skills in DIY players / the player editor were mismatched (the new engine renumbered skills)\n· Restored features lost in 1.1.0: card overall including boosters, My League time / weather / grass / pitch, My League regulation and injury settings, skill actions on Trending cards\n· Diagnostics: the exported diagnostic log now includes where the game crashed\n· Download: about 90 MB from 1.1.0 / 1.1.0.1 / 1.1.0.2, no new resources; from 1.0.x the full app (about 1 GB) and resource pack (about 5 GB) are needed
+app.delta	311020100	90253859	628f82dccb138b29c58565852f30e10483f44101dfee61d69a207671aaafd8e0	https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0--to--73efootball-1.1.0.3.efd
+app.delta	311020100	90253859	628f82dccb138b29c58565852f30e10483f44101dfee61d69a207671aaafd8e0	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0--to--73efootball-1.1.0.3.efd
+app.delta	311020100	90253859	628f82dccb138b29c58565852f30e10483f44101dfee61d69a207671aaafd8e0	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0--to--73efootball-1.1.0.3.efd
+app.delta	311020101	90253859	3cf32bfd689ac7a68692377e03b5fe16904d759a58e1e6379bdecfb615515ea1	https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.1--to--73efootball-1.1.0.3.efd
+app.delta	311020101	90253859	3cf32bfd689ac7a68692377e03b5fe16904d759a58e1e6379bdecfb615515ea1	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.1--to--73efootball-1.1.0.3.efd
+app.delta	311020101	90253859	3cf32bfd689ac7a68692377e03b5fe16904d759a58e1e6379bdecfb615515ea1	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.1--to--73efootball-1.1.0.3.efd
+app.delta	311020102	90253859	ddce89c46ce77c34cf8933988f38eab1a445d6497efc98e7e187f9a23818d11b	https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.2--to--73efootball-1.1.0.3.efd
+app.delta	311020102	90253859	ddce89c46ce77c34cf8933988f38eab1a445d6497efc98e7e187f9a23818d11b	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.2--to--73efootball-1.1.0.3.efd
+app.delta	311020102	90253859	ddce89c46ce77c34cf8933988f38eab1a445d6497efc98e7e187f9a23818d11b	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.1.0.3/73efootball-1.1.0.2--to--73efootball-1.1.0.3.efd
 resources	311010209	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010210	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010211	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
@@ -38,6 +41,7 @@ resources	311010226	2ba8667f4335e4324fc7f42cc406b4b20ef036c0b9d4fca4ac4a3a394759
 resources	311020100	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 resources	311020101	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 resources	311020102	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
+resources	311020103	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614
 bundle	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	1078110
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
@@ -99,4 +103,4 @@ pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	0	19922944
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	1	1992294400	27ce747f54f1022d330bdf6d7552848d10aaddb6e1465b06eba914c9bd8866d1
 pack	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	2	1126757418	75913f81a66a94fb55af7af38fbc2da1d26f24b861a141602118b418d4c05fcd
 packlink	fea03f07725c93708dba8452d808bd89c3e92b78dc197e465658a8f78a9fe614	qq	https://qfile.qq.com/q/MgXigC64cm
-sig	MEQCIFDu22AWZcpHeunvAiowherYhtPsvuGOhlpyS3U9f2tTAiBvddAK5pnO/KC+zQUOKz4bSz+iDIP2OwoG2o+dmUeXYA==
+sig	MEYCIQCASCffxGetbC3oBo++KpfvY9UUehdG0fpkxkCDwc6b8wIhAP0TAEl7E1szb0mvNZqxn6K+ErlLTJcF+wdFl370MJVz
