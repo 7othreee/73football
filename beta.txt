@@ -1,65 +1,68 @@
 EFR-CHANNEL-1
 track	beta
-serial	20261217104008
-published	2026-12-17T10:40:09+00:00
-app.versionCode	311020201
-app.versionName	1.2.0.1
+serial	20261218182438
+published	2026-12-18T10:24:41+00:00
+app.versionCode	311020202
+app.versionName	1.2.0.2
 app.minVersionCode	0
-app.bytes	1024166650
-app.sha256	8ece82eb7bd2e3a7ad5a2e65515e8138ba51a4706096ee9c734f42c4cc3fa35f
-app.url	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.2.0.1.apk
-app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.2.0.1.apk
-app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.2.0.1.apk
-app.notes	73efootball 1.2.0.1 测试版：\n· 新增：哈维（巴萨 08-09）加入 New player 卡池\n· 包含 1.2.0 的全部内容：官服 12-17 新卡 74 张、新教练瓜迪奥拉\n· 存档与已有球员卡全部保留；从 1.2.0 升级不用再下载资源
-app.notes.en	73efootball 1.2.0.1 (beta):\n· New: Xavi (FC Barcelona 08-09) added to the New player pool\n· Includes everything in 1.2.0: 74 official 12-17 cards and the new coach Pep Guardiola\n· Saves and existing cards are kept; updating from 1.2.0 needs no new resources
-app.delta	311020100	111505877	1d52f0c28524f61b2cbadb47c80fbb717ee5b75bc1df3a8e0487fe1112b06611	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0--to--73efootball-1.2.0.1.efd
-app.delta	311020100	111505877	1d52f0c28524f61b2cbadb47c80fbb717ee5b75bc1df3a8e0487fe1112b06611	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0--to--73efootball-1.2.0.1.efd
-app.delta	311020100	111505877	1d52f0c28524f61b2cbadb47c80fbb717ee5b75bc1df3a8e0487fe1112b06611	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0--to--73efootball-1.2.0.1.efd
-app.delta	311020101	91710583	223199a9d735073935667be7c2e194abc57bcd54474bb927c23594dca7df5d13	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.1--to--73efootball-1.2.0.1.efd
-app.delta	311020101	91710583	223199a9d735073935667be7c2e194abc57bcd54474bb927c23594dca7df5d13	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.1--to--73efootball-1.2.0.1.efd
-app.delta	311020101	91710583	223199a9d735073935667be7c2e194abc57bcd54474bb927c23594dca7df5d13	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.1--to--73efootball-1.2.0.1.efd
-app.delta	311020102	91710583	0059eaff9dbeb532210d60d2fd38ca0859e4dd5d1b52e0ced64f21dd157d54d0	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.2--to--73efootball-1.2.0.1.efd
-app.delta	311020102	91710583	0059eaff9dbeb532210d60d2fd38ca0859e4dd5d1b52e0ced64f21dd157d54d0	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.2--to--73efootball-1.2.0.1.efd
-app.delta	311020102	91710583	0059eaff9dbeb532210d60d2fd38ca0859e4dd5d1b52e0ced64f21dd157d54d0	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.2--to--73efootball-1.2.0.1.efd
-app.delta	311020103	36490227	8bc0c2a2b95c162eada3342e049e3664b6f25a92ed24395ec4f3bad91f54f574	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.3--to--73efootball-1.2.0.1.efd
-app.delta	311020103	36490227	8bc0c2a2b95c162eada3342e049e3664b6f25a92ed24395ec4f3bad91f54f574	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.3--to--73efootball-1.2.0.1.efd
-app.delta	311020103	36490227	8bc0c2a2b95c162eada3342e049e3664b6f25a92ed24395ec4f3bad91f54f574	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.3--to--73efootball-1.2.0.1.efd
-app.delta	311020104	36490227	881197b5230645870233f7dc2d5873dc57f068d6a23deae04887bd65c9958357	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.4--to--73efootball-1.2.0.1.efd
-app.delta	311020104	36490227	881197b5230645870233f7dc2d5873dc57f068d6a23deae04887bd65c9958357	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.4--to--73efootball-1.2.0.1.efd
-app.delta	311020104	36490227	881197b5230645870233f7dc2d5873dc57f068d6a23deae04887bd65c9958357	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.4--to--73efootball-1.2.0.1.efd
-app.delta	311020105	36490227	c7aa422d6d3f77ad04044ee4fa0d12aceef27f5970ee9b6c2cfdaf33c598819c	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.5--to--73efootball-1.2.0.1.efd
-app.delta	311020105	36490227	c7aa422d6d3f77ad04044ee4fa0d12aceef27f5970ee9b6c2cfdaf33c598819c	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.5--to--73efootball-1.2.0.1.efd
-app.delta	311020105	36490227	c7aa422d6d3f77ad04044ee4fa0d12aceef27f5970ee9b6c2cfdaf33c598819c	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.5--to--73efootball-1.2.0.1.efd
-app.delta	311020106	36490227	3f786ef3caf6fbe5593bee0ba0103d380f828012a12a34c87a5bf2444a2179be	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.6--to--73efootball-1.2.0.1.efd
-app.delta	311020106	36490227	3f786ef3caf6fbe5593bee0ba0103d380f828012a12a34c87a5bf2444a2179be	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.6--to--73efootball-1.2.0.1.efd
-app.delta	311020106	36490227	3f786ef3caf6fbe5593bee0ba0103d380f828012a12a34c87a5bf2444a2179be	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.6--to--73efootball-1.2.0.1.efd
-app.delta	311020107	36490227	0276ef29d5de27cadb0e8eb8e16824f8dd54ac3cacb25d465555a6bd545cce44	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.7--to--73efootball-1.2.0.1.efd
-app.delta	311020107	36490227	0276ef29d5de27cadb0e8eb8e16824f8dd54ac3cacb25d465555a6bd545cce44	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.7--to--73efootball-1.2.0.1.efd
-app.delta	311020107	36490227	0276ef29d5de27cadb0e8eb8e16824f8dd54ac3cacb25d465555a6bd545cce44	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.7--to--73efootball-1.2.0.1.efd
-app.delta	311020108	36786969	9283066cbfc1bb487e5e8e72dc2d3fc1989716d267368a81ec4ec7f78e51af74	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.8--to--73efootball-1.2.0.1.efd
-app.delta	311020108	36786969	9283066cbfc1bb487e5e8e72dc2d3fc1989716d267368a81ec4ec7f78e51af74	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.8--to--73efootball-1.2.0.1.efd
-app.delta	311020108	36786969	9283066cbfc1bb487e5e8e72dc2d3fc1989716d267368a81ec4ec7f78e51af74	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.8--to--73efootball-1.2.0.1.efd
-app.delta	311020109	36786969	2cf959490fed81c782ef9190596c76ade90f6a51baf65a62d60f0f74261f6d68	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.9--to--73efootball-1.2.0.1.efd
-app.delta	311020109	36786969	2cf959490fed81c782ef9190596c76ade90f6a51baf65a62d60f0f74261f6d68	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.9--to--73efootball-1.2.0.1.efd
-app.delta	311020109	36786969	2cf959490fed81c782ef9190596c76ade90f6a51baf65a62d60f0f74261f6d68	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.9--to--73efootball-1.2.0.1.efd
-app.delta	311020110	36786969	a01f0b2868849f9b5c9c3d89945683669cf40e8ed6c4232688fff85a054b0b5a	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.10--to--73efootball-1.2.0.1.efd
-app.delta	311020110	36786969	a01f0b2868849f9b5c9c3d89945683669cf40e8ed6c4232688fff85a054b0b5a	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.10--to--73efootball-1.2.0.1.efd
-app.delta	311020110	36786969	a01f0b2868849f9b5c9c3d89945683669cf40e8ed6c4232688fff85a054b0b5a	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.10--to--73efootball-1.2.0.1.efd
-app.delta	311020111	36786969	a08fedbc71fb54203cb155d31085215e561b16efa161427e74787c1db5ead550	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.11--to--73efootball-1.2.0.1.efd
-app.delta	311020111	36786969	a08fedbc71fb54203cb155d31085215e561b16efa161427e74787c1db5ead550	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.11--to--73efootball-1.2.0.1.efd
-app.delta	311020111	36786969	a08fedbc71fb54203cb155d31085215e561b16efa161427e74787c1db5ead550	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.11--to--73efootball-1.2.0.1.efd
-app.delta	311020112	36786969	30fae7928c01005851773d2a8928fb38e722b47b47d904fecc5c788d3f0a0393	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.12--to--73efootball-1.2.0.1.efd
-app.delta	311020112	36786969	30fae7928c01005851773d2a8928fb38e722b47b47d904fecc5c788d3f0a0393	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.12--to--73efootball-1.2.0.1.efd
-app.delta	311020112	36786969	30fae7928c01005851773d2a8928fb38e722b47b47d904fecc5c788d3f0a0393	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.12--to--73efootball-1.2.0.1.efd
-app.delta	311020113	36786969	9fbf6c47291e05ecc5c8ad3ad218e94d3143ac84ba2138434df9c5ca47e1e362	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.13--to--73efootball-1.2.0.1.efd
-app.delta	311020113	36786969	9fbf6c47291e05ecc5c8ad3ad218e94d3143ac84ba2138434df9c5ca47e1e362	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.13--to--73efootball-1.2.0.1.efd
-app.delta	311020113	36786969	9fbf6c47291e05ecc5c8ad3ad218e94d3143ac84ba2138434df9c5ca47e1e362	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.13--to--73efootball-1.2.0.1.efd
-app.delta	311020114	35196060	80a9c9a74efdd3987250d82d8d68c7030d7525a242743cc0cb9e726daf44abf6	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.14--to--73efootball-1.2.0.1.efd
-app.delta	311020114	35196060	80a9c9a74efdd3987250d82d8d68c7030d7525a242743cc0cb9e726daf44abf6	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.14--to--73efootball-1.2.0.1.efd
-app.delta	311020114	35196060	80a9c9a74efdd3987250d82d8d68c7030d7525a242743cc0cb9e726daf44abf6	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.1.0.14--to--73efootball-1.2.0.1.efd
-app.delta	311020200	34119395	abaa2dd71ad3e7841f888ac0d57de9166afaa1430b7e57ca20de4ea3535d4ee4	https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.2.0--to--73efootball-1.2.0.1.efd
-app.delta	311020200	34119395	abaa2dd71ad3e7841f888ac0d57de9166afaa1430b7e57ca20de4ea3535d4ee4	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.2.0--to--73efootball-1.2.0.1.efd
-app.delta	311020200	34119395	abaa2dd71ad3e7841f888ac0d57de9166afaa1430b7e57ca20de4ea3535d4ee4	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.1-beta/73efootball-1.2.0--to--73efootball-1.2.0.1.efd
+app.bytes	1024236282
+app.sha256	84fc85dd42e0e9335a0ab2b5bb05b43185412bdb2d3c2cbb3ff41d7ebb72a467
+app.url	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0.2.apk
+app.url	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0.2.apk
+app.url	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0.2.apk
+app.notes	73efootball 1.2.0.2 测试版：\n· 新增自制卡：萨穆埃尔·埃托奥（巴萨 05-06）、利昂内尔·梅西（巴萨 10-11），使用游戏原生脸模，小头像铺满整幅\n· 修复：大师联赛“我的手机”里的编辑器在 1.2.0 起消失\n· 修复：启动器球员编辑器里 DIY 球员不显示图片\n· 修复：维阿、阿尔维斯/马斯切拉诺/阿比达尔等卡的小卡左侧背景发黑\n· 存档与已有球员卡全部保留；从 1.2.0.1 升级另下载少量新资源
+app.notes.en	73efootball 1.2.0.2 (beta):\n· New authored cards: Samuel Eto'o (FC Barcelona 05-06) and Lionel Messi (FC Barcelona 10-11), native faces, full-frame small heads\n· Fix: the Master League editor app was missing from the phone since 1.2.0\n· Fix: DIY players had no picture in the launcher player editor\n· Fix: black left strip on the small card of Weah, Alves / Mascherano / Abidal and others\n· Saves and existing cards are kept; updating from 1.2.0.1 downloads a small amount of new resources
+app.delta	311020100	111872251	667ff6269f7e83c5e372116959ff59aab4e802e9ad19bb34084f46014f752b70	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0--to--73efootball-1.2.0.2.efd
+app.delta	311020100	111872251	667ff6269f7e83c5e372116959ff59aab4e802e9ad19bb34084f46014f752b70	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0--to--73efootball-1.2.0.2.efd
+app.delta	311020100	111872251	667ff6269f7e83c5e372116959ff59aab4e802e9ad19bb34084f46014f752b70	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0--to--73efootball-1.2.0.2.efd
+app.delta	311020101	92076957	9285c90fd78901a225f3f0a6d801cd37fe35cd326d51dc799ea218db2758bda1	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.1--to--73efootball-1.2.0.2.efd
+app.delta	311020101	92076957	9285c90fd78901a225f3f0a6d801cd37fe35cd326d51dc799ea218db2758bda1	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.1--to--73efootball-1.2.0.2.efd
+app.delta	311020101	92076957	9285c90fd78901a225f3f0a6d801cd37fe35cd326d51dc799ea218db2758bda1	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.1--to--73efootball-1.2.0.2.efd
+app.delta	311020102	92076957	1b15c3f0f667cea3d477e894ba8ee3cf1b3fda8b8e5ca04290678a232f0ac73f	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.2--to--73efootball-1.2.0.2.efd
+app.delta	311020102	92076957	1b15c3f0f667cea3d477e894ba8ee3cf1b3fda8b8e5ca04290678a232f0ac73f	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.2--to--73efootball-1.2.0.2.efd
+app.delta	311020102	92076957	1b15c3f0f667cea3d477e894ba8ee3cf1b3fda8b8e5ca04290678a232f0ac73f	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.2--to--73efootball-1.2.0.2.efd
+app.delta	311020103	36856601	bc2ee02f98313f6a8099c765824611792eb9dfd37ae4f16887c7e4f0ed9dab5b	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.3--to--73efootball-1.2.0.2.efd
+app.delta	311020103	36856601	bc2ee02f98313f6a8099c765824611792eb9dfd37ae4f16887c7e4f0ed9dab5b	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.3--to--73efootball-1.2.0.2.efd
+app.delta	311020103	36856601	bc2ee02f98313f6a8099c765824611792eb9dfd37ae4f16887c7e4f0ed9dab5b	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.3--to--73efootball-1.2.0.2.efd
+app.delta	311020104	36856601	ded993a242c3e6ade8fdd00715448af3fb9a58ab7a254670bd231e0935711e98	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.4--to--73efootball-1.2.0.2.efd
+app.delta	311020104	36856601	ded993a242c3e6ade8fdd00715448af3fb9a58ab7a254670bd231e0935711e98	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.4--to--73efootball-1.2.0.2.efd
+app.delta	311020104	36856601	ded993a242c3e6ade8fdd00715448af3fb9a58ab7a254670bd231e0935711e98	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.4--to--73efootball-1.2.0.2.efd
+app.delta	311020105	36856601	06266c513751480ad705a8145aebad1c7c41973ab66449bafbd096eb95e69b7c	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.5--to--73efootball-1.2.0.2.efd
+app.delta	311020105	36856601	06266c513751480ad705a8145aebad1c7c41973ab66449bafbd096eb95e69b7c	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.5--to--73efootball-1.2.0.2.efd
+app.delta	311020105	36856601	06266c513751480ad705a8145aebad1c7c41973ab66449bafbd096eb95e69b7c	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.5--to--73efootball-1.2.0.2.efd
+app.delta	311020106	36856601	0d251de3738f5aad72aa70282c11a6cc750353a3cb80aede7d230be35cae1f22	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.6--to--73efootball-1.2.0.2.efd
+app.delta	311020106	36856601	0d251de3738f5aad72aa70282c11a6cc750353a3cb80aede7d230be35cae1f22	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.6--to--73efootball-1.2.0.2.efd
+app.delta	311020106	36856601	0d251de3738f5aad72aa70282c11a6cc750353a3cb80aede7d230be35cae1f22	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.6--to--73efootball-1.2.0.2.efd
+app.delta	311020107	36856601	45b66fbe92c33ec9a420225b6f61df25a77a1004701d1ab8d7b9ff040eb1c721	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.7--to--73efootball-1.2.0.2.efd
+app.delta	311020107	36856601	45b66fbe92c33ec9a420225b6f61df25a77a1004701d1ab8d7b9ff040eb1c721	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.7--to--73efootball-1.2.0.2.efd
+app.delta	311020107	36856601	45b66fbe92c33ec9a420225b6f61df25a77a1004701d1ab8d7b9ff040eb1c721	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.7--to--73efootball-1.2.0.2.efd
+app.delta	311020108	36856601	c4d59ee02a3a5915ac056e1dbbc3d6a863dd09c4cae43fac46182780dbd466eb	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.8--to--73efootball-1.2.0.2.efd
+app.delta	311020108	36856601	c4d59ee02a3a5915ac056e1dbbc3d6a863dd09c4cae43fac46182780dbd466eb	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.8--to--73efootball-1.2.0.2.efd
+app.delta	311020108	36856601	c4d59ee02a3a5915ac056e1dbbc3d6a863dd09c4cae43fac46182780dbd466eb	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.8--to--73efootball-1.2.0.2.efd
+app.delta	311020109	36546472	bfd6e57a72465ad72af42125732432ab3f408f59e21b2630e47cbbe4a4566688	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.9--to--73efootball-1.2.0.2.efd
+app.delta	311020109	36546472	bfd6e57a72465ad72af42125732432ab3f408f59e21b2630e47cbbe4a4566688	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.9--to--73efootball-1.2.0.2.efd
+app.delta	311020109	36546472	bfd6e57a72465ad72af42125732432ab3f408f59e21b2630e47cbbe4a4566688	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.9--to--73efootball-1.2.0.2.efd
+app.delta	311020110	36546472	f968527cadbca1ab06c538aaf63cd803a29a590dc4fdbac64f8bda34ff69a00d	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.10--to--73efootball-1.2.0.2.efd
+app.delta	311020110	36546472	f968527cadbca1ab06c538aaf63cd803a29a590dc4fdbac64f8bda34ff69a00d	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.10--to--73efootball-1.2.0.2.efd
+app.delta	311020110	36546472	f968527cadbca1ab06c538aaf63cd803a29a590dc4fdbac64f8bda34ff69a00d	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.10--to--73efootball-1.2.0.2.efd
+app.delta	311020111	36546472	8bc675cc818a408fb05f8c330d031dcccbcafddb39c03cbffbff4c05d13ab841	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.11--to--73efootball-1.2.0.2.efd
+app.delta	311020111	36546472	8bc675cc818a408fb05f8c330d031dcccbcafddb39c03cbffbff4c05d13ab841	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.11--to--73efootball-1.2.0.2.efd
+app.delta	311020111	36546472	8bc675cc818a408fb05f8c330d031dcccbcafddb39c03cbffbff4c05d13ab841	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.11--to--73efootball-1.2.0.2.efd
+app.delta	311020112	36546472	229e4e9d2c44e299225bb14d4b11d9c746b62c72873ee7b5a9ddcdb9d0904f85	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.12--to--73efootball-1.2.0.2.efd
+app.delta	311020112	36546472	229e4e9d2c44e299225bb14d4b11d9c746b62c72873ee7b5a9ddcdb9d0904f85	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.12--to--73efootball-1.2.0.2.efd
+app.delta	311020112	36546472	229e4e9d2c44e299225bb14d4b11d9c746b62c72873ee7b5a9ddcdb9d0904f85	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.12--to--73efootball-1.2.0.2.efd
+app.delta	311020113	36546472	fea3e8509a901af72755b43ba80770e5ae63049be96bd278bbf2a5f2a54587c9	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.13--to--73efootball-1.2.0.2.efd
+app.delta	311020113	36546472	fea3e8509a901af72755b43ba80770e5ae63049be96bd278bbf2a5f2a54587c9	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.13--to--73efootball-1.2.0.2.efd
+app.delta	311020113	36546472	fea3e8509a901af72755b43ba80770e5ae63049be96bd278bbf2a5f2a54587c9	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.13--to--73efootball-1.2.0.2.efd
+app.delta	311020114	35562434	6d48ca3eeb60c3da544fcc5b8e5780bfc1d50d5890d787f832994ab78bcb774a	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.14--to--73efootball-1.2.0.2.efd
+app.delta	311020114	35562434	6d48ca3eeb60c3da544fcc5b8e5780bfc1d50d5890d787f832994ab78bcb774a	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.14--to--73efootball-1.2.0.2.efd
+app.delta	311020114	35562434	6d48ca3eeb60c3da544fcc5b8e5780bfc1d50d5890d787f832994ab78bcb774a	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.1.0.14--to--73efootball-1.2.0.2.efd
+app.delta	311020200	35562434	003fee7fb40f188aaef1efb9128b45f5d284bfa40eec420a9e0634389c7b6c9f	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0--to--73efootball-1.2.0.2.efd
+app.delta	311020200	35562434	003fee7fb40f188aaef1efb9128b45f5d284bfa40eec420a9e0634389c7b6c9f	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0--to--73efootball-1.2.0.2.efd
+app.delta	311020200	35562434	003fee7fb40f188aaef1efb9128b45f5d284bfa40eec420a9e0634389c7b6c9f	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0--to--73efootball-1.2.0.2.efd
+app.delta	311020201	35562434	b1ea2a3e4753d01f926cfdc7ee5eab5ddf012bf268721d44d3601e26239148ff	https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0.1--to--73efootball-1.2.0.2.efd
+app.delta	311020201	35562434	b1ea2a3e4753d01f926cfdc7ee5eab5ddf012bf268721d44d3601e26239148ff	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0.1--to--73efootball-1.2.0.2.efd
+app.delta	311020201	35562434	b1ea2a3e4753d01f926cfdc7ee5eab5ddf012bf268721d44d3601e26239148ff	https://ghfast.top/https://github.com/7othreee/73football/releases/download/v1.2.0.2-beta/73efootball-1.2.0.1--to--73efootball-1.2.0.2.efd
 resources	311010209	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010210	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
 resources	311010211	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858
@@ -93,6 +96,7 @@ resources	311020113	e6fec1bd5660657bb3ca8baeb9d70133ad9eaa4605f9cd5d51aa6273bcfd
 resources	311020114	e6fec1bd5660657bb3ca8baeb9d70133ad9eaa4605f9cd5d51aa6273bcfd94fa
 resources	311020200	d455344107189ebd5d00b91c19652e5050b8d6478b35c8fce7a355a60de77467
 resources	311020201	d455344107189ebd5d00b91c19652e5050b8d6478b35c8fce7a355a60de77467
+resources	311020202	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561
 bundle	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	1078110
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
 object	3e2fdeece49a824e0b1fa9e4553c96df25b19bc89721b2a8e3dc7dc3ec07c858	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
@@ -246,4 +250,38 @@ filedelta	d455344107189ebd5d00b91c19652e5050b8d6478b35c8fce7a355a60de77467	92e2f
 filedelta	d455344107189ebd5d00b91c19652e5050b8d6478b35c8fce7a355a60de77467	bc0d76906e5375ebd78b5e19ab7cc266a7c4249ec37271a596e88b0b05eddccb	dee9605c27945d6cfe9acc478048310d1b005a8b97a789e513290afc995bf739	5874399	83968a68b127ad8d19cf61a9acf02cea1876147bc674053b4b5cbc64cf8e2682
 filedelta	d455344107189ebd5d00b91c19652e5050b8d6478b35c8fce7a355a60de77467	92e2fc3f3a429c70c97b673f4464dc00dbca0cb96a3da23b4dea6521aeffaeff	d3d6ddbecff54c238372ae66b20887550a0a366139c3a1ff8e80d03cce648390	365230	67e46cf9ff67e1c41d46974dea2a5c9f15f9df678b8edf299c6758344f052f6d
 filedelta	d455344107189ebd5d00b91c19652e5050b8d6478b35c8fce7a355a60de77467	92e2fc3f3a429c70c97b673f4464dc00dbca0cb96a3da23b4dea6521aeffaeff	4f3fec347f0e0f68c4a2f504f6f3572230fa166bb3f98990cd3cf905b479f4f5	4871	17a15c787908c8ca99a4125ea97fa5bd2922892b24f6bc9edc70b6b4abeab0df
-sig	MEYCIQDTJtw7ZGzD1VCDBi3L7DC3GmCMaLCRs8lSQl7cPolIWgIhAP8wVOu3WT+VP3sa2JGW02AgicGoa0wcGLs/9amflNe6
+bundle	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	1076675
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.2.0.2/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.2.0.2/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.2.0.2/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.2.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.2.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.2.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.1.0.13/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.1.0.13/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.1.0.13/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.1.0.10/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.1.0.10/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.1.0.10/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.1.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.1.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.1.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.0.8.1/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.8.1/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.0.8.1/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.0.6/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.6/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.0.6/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghproxy.net/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
+object	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	https://ghfast.top/https://github.com/7othreee/73football/releases/download/res-1.0.0/{sha256}
+pack	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	0	1992294400	2bfb54f6395bf9eaee1c89f42aa822416f69ed0ab5f02cb7edc5375f88400f84
+pack	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	1	1992294400	5a8c5c9388e4e85229eaffb9c44e0b6a3a7b533b09e6b195d65fa7a372fd277a
+pack	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	2	1161564880	5be6ad8bbeb34942d4b9e2365ba2ff7a1b397fcdd565d73a85827850a5d55439
+filedelta	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	e9eef14d3801d2ec0889cd9dc011d07a5eb9dd10d9e1fe0628b4d3db1971b657	bc0d76906e5375ebd78b5e19ab7cc266a7c4249ec37271a596e88b0b05eddccb	4893759	d2df3bd86cfdbdd5dd3017f7b4bd9cbf85262a3bc0498f2c1d57c8e7c9bf92ad
+filedelta	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	829dcf5dd6852cf2a8e0e317b19b5a81d5c01bc39a0594feb2fdcbad1dc8cad4	92e2fc3f3a429c70c97b673f4464dc00dbca0cb96a3da23b4dea6521aeffaeff	365221	eeccd6e8f5acc2845028348745ee6db63712ea0ec7e75550de7019f056e8b6e6
+filedelta	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	829dcf5dd6852cf2a8e0e317b19b5a81d5c01bc39a0594feb2fdcbad1dc8cad4	7d5f930b9609a66ecc5a7b2c45e4db6083790071bb8cf98c7c2b222d45728541	4874	ce27f267f79fb2b726d946a5dcabc128b7f686e83b290e87ffe1f55956dd750d
+filedelta	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	e9eef14d3801d2ec0889cd9dc011d07a5eb9dd10d9e1fe0628b4d3db1971b657	dee9605c27945d6cfe9acc478048310d1b005a8b97a789e513290afc995bf739	10766662	792cd4a610bd18ffdb546c823686f23cd685005cba2eac3c775a65d3f8601568
+filedelta	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	829dcf5dd6852cf2a8e0e317b19b5a81d5c01bc39a0594feb2fdcbad1dc8cad4	d3d6ddbecff54c238372ae66b20887550a0a366139c3a1ff8e80d03cce648390	365225	98b8c453280d954ef8e890bd7521f1bfe7839cda871692033cbb6f5d8a144632
+filedelta	05e54623cfe641f30aae7fe5ec34a4621461e042f390875e5d41e8d9b34dd561	829dcf5dd6852cf2a8e0e317b19b5a81d5c01bc39a0594feb2fdcbad1dc8cad4	4f3fec347f0e0f68c4a2f504f6f3572230fa166bb3f98990cd3cf905b479f4f5	365225	fd98d898ffde35b13ec94ecc76986ad34a5b56af260d995be52c558df35e5a7e
+sig	MEUCIQCpr69JpN+rHlssCN8/fg9Mv1jnOM0dWLFeYlJ/A7lFUgIgPDv1+v8/LfOnedKonqnYIMxVJKGS0B+FmGrRdfU0oN4=
